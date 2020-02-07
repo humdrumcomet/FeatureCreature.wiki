@@ -17,6 +17,13 @@ Feature Creature is a project management tool designed to take feature creep and
 
 5. Feature creature should be set up in such a way that the project can be either distributed, or centralized (if using sql, set up to use either sqlite or postgresql, whichever the user prefers). It should thus also allow for permission levels and administrative control of the project files if using a centralized model. The reason for this is to allow for individual or small projects to be set up and started with little to no overhead, but as things evolve/progress, it can grow to meet the needs or larger teams.
 
+## Interaction with the tool
+One of the questions we need to answer is how is a user going to interact with the tool. Is it purely a command line tool with a visualization which cannot be modified? Or are we going to allow the user to modify things in the visualization tool for example by adding a new node. Or do we have both?
+
+### Things to consider
+1. Ease of use
+2. Having consistency across the visualization and cmdline application
+
 ## Specific Implementation Methodology
 The toolboxes thought to enable the above are D3.js, for the visualization; python, for the backend; and postgresql and/or sqlite (or maybe dqlite by canonical for distributed sqlite), as the storage unit for the data.
 
