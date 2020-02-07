@@ -19,3 +19,7 @@ Feature Creature is a project management tool designed to take feature creep and
 
 ## Specific Implementation Methodology
 The toolboxes thought to enable the above are D3.js, for the visualization; python, for the backend; and postgresql and/or sqlite (or maybe dqlite by canonical for distributed sqlite), as the storage unit for the data.
+
+### Potential tools
+1. [Electron](https://www.electronjs.org/docs) -  This is in pure javascript but has the benefit of working natively with HTML, CSS quite easily. It is also a tried and tested tool.
+2. [Flexxui](https://github.com/flexxui/flexx) - Pure python. Not sure on the robustness of the tool.
