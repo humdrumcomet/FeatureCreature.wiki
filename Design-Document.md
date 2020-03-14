@@ -34,3 +34,53 @@ The toolboxes thought to enable the above are D3.js, for the visualization; pyth
 ### Potential tools
 1. [Electron](https://www.electronjs.org/docs) -  This is in pure javascript but has the benefit of working natively with HTML, CSS quite easily. It is also a tried and tested tool.
 2. [Flexxui](https://github.com/flexxui/flexx) - Pure python. Not sure on the robustness of the tool.
+
+
+### Rules:
+    - Ideas are nodes in Lightening
+    - Child ideas are dependant on tasks within parent idea
+    - Tasks exist within ideas and start and terminate at ideas
+    - Tasks can have subtask and be introduced aribtrarily
+    - Never have view of Idea in parallel with tasks
+    - Each view (pert, kanban, gantt, lightening) can display entire chart or single idea with
+        sub-ideas, or tasks with sub-tasks depending on chart
+
+### Objects:
+    - Ideas
+        - Notes
+        - Parents/children
+        - Genesis Date
+        - Status
+        - Description
+        - Tasks
+        - Progress
+        - Creator
+
+    - Tasks (actionable items)
+        - Create date
+        - Start date (theorectically assigned by parents)
+        - Due date
+        - Time spent
+            - Sessions
+        - Parents/children
+        - Status
+        - Description
+        - Progress (if a parent)
+        - Creator
+        - Asset required
+        - Team (assigned to)
+        - Urgency
+        - Recurrence
+            - Rate
+        - Time info
+            - Optimitic Completion
+            - Probable Completion
+            - Pessimistic Completion
+            - Slack
+
+### Views:
+    - Lightning
+    - Gantt
+    - Kanban
+    - Pert
+    - Burndown
