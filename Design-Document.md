@@ -37,15 +37,28 @@ The toolboxes thought to enable the above are D3.js, for the visualization; pyth
 
 
 ### Rules:
-    - Ideas are nodes in Lightening
+    - Ideas are nodes in Lightening 
     - Child ideas are dependant on tasks within parent idea
+    - Groups are containers for ideas and can be arbitraily nested and contain as many ideas
+        as needed. A non-expanded group will show all connections to other groups
     - Tasks exist within ideas and start and terminate at ideas
     - Tasks can have subtask and be introduced aribtrarily
-    - Never have view of Idea in parallel with tasks
+    - Tasks never exist in parallel with ideas at the top level but sub ideas can exist parallel to 
+        tasks
     - Each view (pert, kanban, gantt, lightening) can display entire chart or single idea with
         sub-ideas, or tasks with sub-tasks depending on chart
 
 ### Objects:
+    - Group
+        - Notes
+        - Parents/children (inherited)
+        - sub/super (inherited)
+        - Status (inherited)
+        - Description (inherited)
+        - Tasks (inherited)
+        - Progress (inherited)
+        - Creator (inherited)
+
     - Ideas
         - Notes
         - Parents/children
